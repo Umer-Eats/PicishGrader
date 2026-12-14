@@ -1,0 +1,17 @@
+{
+  "workspace": ".",
+  "font": "Arial Rounded MT Bold",
+  "pages": [
+    {
+      "input": "student_1_page1.jpeg",
+      "output": "Student 1.1 - Annotated.png",
+      "rotate": 270,
+      "annotations": [
+        { "text": "Graded: 27/35 + 1 EC", "x": 630, "y": 120, "color": "green", "size": "med" },
+        { "text": "X Creatine phosphate", "x": 755, "y": 250, "color": "red", "size": "small" },
+        { "text": "OK", "x": 755, "y": 268, "color": "green", "size": "small" },
+        { "text": "X Correct Order: 4, 1, 2, 3", "x": 175, "y": 655, "color": "red", "size": "med" }
+      ]
+    }
+  ]
+}
